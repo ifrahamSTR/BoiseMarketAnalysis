@@ -73,7 +73,7 @@ const s0 = await ev(() => ({ n: UW.listings.length, shown: UW.matchSet.size, her
   labels: [...document.querySelectorAll(".uw-peak .uw-mk__lab")].map((x) => x.textContent), downtown: !!document.querySelector(".uw-mk--downtown"), ski: !!document.querySelector(".uw-mk--ski") }));
 check(s0.n === 300, "300 Airbnb comps loaded (" + s0.n + ")");
 check(s0.minRev === null && s0.shown === 300, "no default revenue floor: " + s0.shown + " of 300 shown");
-check(/^300\n/.test(s0.hero) && s0.village && s0.peaks, "hero shows the 300 comps; city limits and mountains on by default");
+check((/^300\n/.test(s0.hero) || /^\d+\nacquisition targets underwritten/.test(s0.hero)) && s0.village && s0.peaks, "hero shows the 300 comps (no tabs yet) or the underwritten tally; city limits and mountains on by default");
 check(s0.labels.some((t) => /Shafer Butte7,572 ft/.test(t)) && s0.labels.some((t) => /Table Rock/.test(t)) && s0.downtown && s0.ski, "Shafer Butte (7,572 ft), Table Rock, downtown and Bogus Basin marked");
 check(await ev(() => UW.ui.selected === null && !location.hash.includes("p=") && /Overview/.test(document.querySelector(".uw-pickctl [data-pk=overview]").textContent)), "starts in the overview: no target selected, an Overview button on the map");
 

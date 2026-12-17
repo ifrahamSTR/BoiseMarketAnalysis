@@ -1,6 +1,6 @@
 {
  "spreadsheetId": "1EgC4HatlsrFwZVyajNlffuAHny5SOfGczfq1DwVDEfE",
- "synced": "2026-12-17",
+ "synced": "2026-12-18",
  "tabs": [
   {
    "name": "Main_Sheet",
@@ -18,6 +18,12 @@
    "gid": 410000001,
    "role": "defaults",
    "file": "opex_defaults.csv"
+  },
+  {
+   "name": "101",
+   "gid": 101001,
+   "role": "property",
+   "file": "UW'ing - 101.csv"
   }
  ]
 }
